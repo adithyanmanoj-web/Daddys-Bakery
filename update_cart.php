@@ -1,0 +1,1 @@
+<?php require 'config.php'; if($_SERVER['REQUEST_METHOD']==='POST'){foreach(($_POST['qty']??[]) as $id=>$qty){if(find_product((string)$id)){ $q=max(0,min(20,(int)$qty));if($q===0)unset($_SESSION['cart'][$id]);else $_SESSION['cart'][$id]=$q;}}flash('Basket updated.');}header('Location: cart.php');exit; ?>

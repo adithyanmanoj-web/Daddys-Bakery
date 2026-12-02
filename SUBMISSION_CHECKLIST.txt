@@ -1,0 +1,11 @@
+DADDY'S BAKERY — SUBMISSION CHECKLIST
+[ ] Run locally and test all modules
+[ ] Run php setup_admin.php and change admin credentials before deployment
+[ ] Replace sample business content with owner-approved details
+[ ] Obtain signed business-owner consent; attach to report
+[ ] Replace SVG/emoji product artwork with approved photographs
+[ ] Capture genuine screenshots of each module and insert into report
+[ ] Add all four members' names, roll numbers, institution and guide
+[ ] Deploy to a PHP-capable host and add the actual public URL
+[ ] Test on mobile and desktop
+[ ] Do not claim live payment integration: current checkout is a simulation
