@@ -5,3 +5,101 @@
 /* Premium photo catalogue + banner upgrade */
 .hero-premium{background:linear-gradient(120deg,#241710,#5c3828 62%,#a66a40);color:#fff;padding:70px 0 78px}.hero-premium .hero-copy>p{color:#eadbd0}.hero-premium .eyebrow{color:#f1c18e}.hero-premium h1 em{color:#f2c38f}.hero-premium .text-link{color:#fff;border-color:#e9b88b}.hero-premium .hero-note{color:#eadbd0}.hero-banner-photo{min-height:400px;border-radius:24px;overflow:hidden;background:linear-gradient(0deg,rgba(30,18,11,.22),rgba(30,18,11,.05)),url('https://images.unsplash.com/photo-1509440159596-0249088772ff?w=1400&auto=format&fit=crop') center/cover;box-shadow:0 25px 55px rgba(0,0,0,.26);display:flex;align-items:flex-end;justify-content:flex-end;padding:28px}.banner-badge{backdrop-filter:blur(12px);background:rgba(255,248,237,.92);color:#493126;border-radius:16px;padding:20px 24px;display:grid;box-shadow:0 14px 40px rgba(0,0,0,.2);min-width:180px}.banner-badge span{font-size:10px;letter-spacing:2px;color:#a64f35;font-weight:800}.banner-badge strong{font:700 25px 'Playfair Display'}.banner-badge small{color:#786a61}.product-art{border-radius:5px;position:relative}.product-art img{width:100%;height:100%;object-fit:cover;transition:transform .45s ease}.product-card:hover .product-art img{transform:scale(1.06)}.product-art span{position:absolute}.product-category{display:block;margin-bottom:3px}.detail-art img{width:100%;height:100%;object-fit:cover}.hero-premium .btn-primary{background:#e4ad79;color:#321d13}.hero-premium .btn-primary:hover{background:#f1c38f}.hero-premium .photo-tag{display:none}
 @media(max-width:650px){.hero-premium{padding:42px 0}.hero-banner-photo{min-height:280px;padding:16px}.banner-badge{min-width:150px;padding:14px}.banner-badge strong{font-size:21px}}
+
+
+/* =========================================================
+   DADDY'S BAKERY — BLACK & GOLD LUXURY THEME
+   ========================================================= */
+:root{
+ --ink:#F4F0E7;--muted:#B8B1A4;--cream:#171717;--paper:#101010;
+ --rust:#D4AF37;--rust-dark:#B89425;--peach:#28251D;--line:#39352B;
+ --sage:#D4AF37;--shadow:0 20px 55px rgba(0,0,0,.42);
+}
+html{background:#101010}
+body{background:#101010;color:#F4F0E7;font-family:'DM Sans',sans-serif}
+a{color:inherit}a:hover{color:#E8C85A}
+.site-header{background:rgba(12,12,12,.96);border-bottom:1px solid #403722}
+.brand{color:#F5F0E5;font-family:'Cormorant Garamond',serif;font-size:27px;letter-spacing:.3px}
+.brand em{color:#D4AF37}
+.brand-mark{background:linear-gradient(145deg,#F0D77A,#A9821E);color:#111;border:1px solid #F5DE8A;box-shadow:0 4px 18px rgba(212,175,55,.22)}
+.main-nav{color:#E8E1D2}
+.main-nav a{transition:color .2s}
+.main-nav a:hover,.main-nav a:focus{color:#E4C45B}
+.nav-cart span{background:#D4AF37;color:#111;font-weight:800}
+.nav-toggle{color:#E7D9B5}
+.hero{background:#151515}
+.hero-premium{background:radial-gradient(circle at 78% 20%,#3B321D 0,#171510 34%,#090909 78%);color:#F8F3E8;border-bottom:1px solid #3B321D}
+.hero-premium .eyebrow,.eyebrow{color:#D4AF37}
+.hero h1,.page-hero h1,.hero-premium h1{color:#F7F1E5}
+.hero h1 em,.page-hero h1 em,.story-band h2 em,.product-detail h1 em{color:#D4AF37}
+.hero-copy>p,.page-hero p{color:#C2BBAE}
+.hero-premium .hero-copy>p,.hero-premium .hero-note{color:#D2C8B5}
+.hero-premium .eyebrow{color:#E5C65C}
+.hero-premium h1 em{color:#E3C45B}
+.hero-premium .text-link{color:#E8D8A8;border-color:#D4AF37}
+.btn{border-radius:2px;letter-spacing:.4px;text-transform:uppercase;font-size:11px}
+.btn-primary{background:linear-gradient(135deg,#E8CD70,#B18A24);color:#111;border:1px solid #E8D17B;box-shadow:0 7px 22px rgba(212,175,55,.16)}
+.btn-primary:hover{background:linear-gradient(135deg,#F5DE8A,#C49B2B);color:#080808}
+.btn-outline{border:1px solid #8D7432;color:#E9D99F;background:transparent}
+.btn-outline:hover{background:#D4AF37;color:#111}
+.btn-light{background:#F0D77A;color:#111}
+.text-link{border-color:#D4AF37}
+.hero-banner-photo{border:1px solid #8C7131;border-radius:3px;box-shadow:0 28px 70px rgba(0,0,0,.55)}
+.banner-badge{background:rgba(15,15,15,.91);color:#F5EEDC;border:1px solid #9C7D2C;border-radius:2px}
+.banner-badge span{color:#D4AF37}.banner-badge strong{color:#F7EAC4}.banner-badge small{color:#BDB19A}
+.photo-tag{background:#191919;color:#C8BFAE;border:1px solid #6F5926}
+.photo-tag strong{color:#E6C75B}
+.section{background:#101010}
+.section:nth-of-type(even){background:#151515}
+.section-heading h2,.section h2,.values-grid h3,.about-grid h2,.contact-grid h2{color:#F3EBDD}
+.product-card{background:#191919;border:1px solid #3D3627;border-radius:2px}
+.product-card:hover{border-color:#B99735;box-shadow:0 18px 42px rgba(0,0,0,.48)}
+.product-art{background:#252219;border:1px solid #393020;border-radius:1px}
+.art-cake,.art-pastry,.art-bread,.art-cookie{background:#262117}
+.product-info h3{color:#F4EBD8}
+.product-info p,.muted{color:#B8B1A4}
+.product-info>strong,.detail-price{color:#E0C052}
+.product-category{color:#D4AF37}
+.story-band{background:linear-gradient(110deg,#252014,#111 72%);color:#F4EBDD;border-top:1px solid #6C5627;border-bottom:1px solid #6C5627}
+.story-band .eyebrow{color:#E1C45C}.story-band h2 em{color:#E4C65D}.story-band p{color:#C8BEA9}
+.values-grid p{color:#B8B1A4}.value-icon{color:#D4AF37}
+.site-footer{background:#080808;color:#EDE4D2;border-top:1px solid #5B4924}
+.footer-grid p,.footer-bottom{color:#AFA795}
+.footer-grid h3{color:#E1C45C}
+.footer-bottom{border-color:#393226}
+.page-hero{background:linear-gradient(110deg,#1D1A13,#101010);border-bottom:1px solid #40351F}
+.page-hero h1{color:#F5EEDC}
+.filter-chip{border-color:#5A4A27;color:#D8CEB8;background:#171717}
+.filter-chip.active,.filter-chip:hover{background:#D4AF37;color:#111;border-color:#D4AF37}
+.product-detail h1{color:#F3EBDD}
+.detail-art{background:#211D15;border:1px solid #5A4825}
+.buy-form input,.qty-input,.auth-card input,.form-card input,.form-card textarea,.inline-form select{
+ background:#111;color:#F4EBDD;border:1px solid #51452B;border-radius:2px
+}
+.auth-wrap{background:#101010}
+.auth-card,.form-card,.summary-card{background:#191919;color:#F2EBDD;border:1px solid #4B3D21;box-shadow:var(--shadow)}
+.auth-card h1,.summary-card h2,.form-card h2,.empty-state h1{color:#F1E6CF}
+.auth-card label,.form-card label{color:#D9CDAF}
+.auth-card input:focus,.form-card input:focus,.form-card textarea:focus,.qty-input:focus{outline:1px solid #D4AF37;border-color:#D4AF37}
+.notice.success{background:#252719;color:#D9DDAE;border:1px solid #59603B}
+.notice.error,.form-error{background:#301B19;color:#F1B8AA;border:1px solid #754035}
+.empty-state p,.auth-card p{color:#B8B1A4}
+.empty-icon{color:#D4AF37}
+.success-mark{background:#292719;color:#E4C65D;border:1px solid #8A712D}
+.cart-line{border-color:#403829}
+.mini-art{background:#292419;color:#E4C65D;border:1px solid #514329}
+.summary-row{border-color:#403829}
+table{color:#EDE4D2}
+th{background:#282216;color:#E4C65D}
+td,th{border-color:#403829}
+.status-pill{background:#292719;color:#E4D18A;border:1px solid #665528}
+.stat-card{background:#1C1A14;border:1px solid #4A3C22}
+.stat-card span{color:#B8B1A4}.stat-card strong{color:#E5C65C}
+.about-art{background:#211D15;border:1px solid #5A4825;color:#D4AF37}
+.contact-detail strong{color:#E8D8B1}.contact-detail span{color:#B8B1A4}
+hr{border-color:#403829}
+::selection{background:#D4AF37;color:#111}
+@media(max-width:650px){
+ .main-nav{background:#111;border:1px solid #40351F}
+ .hero-premium{background:radial-gradient(circle at 70% 15%,#393019,#111 70%)}
+}
